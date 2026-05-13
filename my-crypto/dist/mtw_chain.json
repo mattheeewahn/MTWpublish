@@ -1,0 +1,28 @@
+{
+  "chain": [
+    {
+      "index": 0,
+      "timestamp": 1778634299.7797914,
+      "transactions": [],
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "nonce": 0,
+      "hash": "64ad4e29e0a1c062e0029e7d4460f4f70be2dd90698d1b09f3ef59970c87ce50"
+    },
+    {
+      "index": 1,
+      "timestamp": 1778634307.4215326,
+      "transactions": [
+        {
+          "sender": "COINBASE",
+          "recipient": "KRC2FC9AD7D34D762B89AF8F375F89505D89CED5692",
+          "amount": 8.0,
+          "tx_id": "coinbase-1"
+        }
+      ],
+      "previous_hash": "64ad4e29e0a1c062e0029e7d4460f4f70be2dd90698d1b09f3ef59970c87ce50",
+      "nonce": 125094,
+      "hash": "0000001a60d9591652f6c1158f195376f68f633792fff8ec3b7cd14f4b4fc332"
+    }
+  ],
+  "pending_transactions": []
+}
